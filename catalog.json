@@ -4,5 +4,29 @@
     "summary": "Textura tecnica y variable para PS4",
     "url": "addons/NevohCix.mcpack",
     "size": 5693767
+  },
+  {
+    "name": "FPS Boost",
+    "summary": "Optimizador de rendimiento y FPS para Minecraft",
+    "url": "addons/FpsBoost.mcpack",
+    "size": 1000000
+  },
+  {
+    "name": "Litematica",
+    "summary": "Guia visual y esquemas de construccion",
+    "url": "addons/Litematica.mcpack",
+    "size": 1000000
+  },
+  {
+    "name": "RG Shader",
+    "summary": "Shader visual optimizado para Bedrock PS4",
+    "url": "addons/RGSHADER.mcpack",
+    "size": 1000000
+  },
+  {
+    "name": "Vibrant Visual",
+    "summary": "Mejora de colores e iluminacion vibrante",
+    "url": "addons/VibrantVisual.mcpack",
+    "size": 1000000
   }
 ]
